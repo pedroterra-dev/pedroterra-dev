@@ -22,4 +22,4 @@ Estudo Análise e Desenvolvimento de Sistemas e gosto de criar sites que resolve
 
 ## Contato
 
-[Portfólio](pedroterra.vercel.app) · [LinkedIn](https://www.linkedin.com/in/phtstack/) · [E-mail](dev.pedroterra@gmail.com)
+[Portfólio](https://pedroterra.vercel.app) · [LinkedIn](https://www.linkedin.com/in/phtstack/) · [E-mail](dev.pedroterra@gmail.com)
