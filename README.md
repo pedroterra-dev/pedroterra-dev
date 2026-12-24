@@ -4,7 +4,11 @@
 
 ## Sobre mim
 
-Estudo Análise e Desenvolvimento de Sistemas e gosto de criar sites que resolvem algo de verdade. Estou em busca de uma oportunidade na área.
+Estudo Análise e Desenvolvimento de Sistemas e gosto de criar sites que resolvem algo de verdade.
+
+Trabalho com Python, HTML, CSS e JavaScript. Entre meus projetos estão o Hypelist, um calendário de lançamentos e promoções de jogos com API própria de notícias, e um site para um escritório de contabilidade.
+
+Busco um estágio ou vaga júnior em desenvolvimento web.
 
 ## Tecnologias
 
